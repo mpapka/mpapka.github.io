@@ -910,8 +910,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026_11_15-SC26/";
-            },},{id: "news-speaking-at-chicago-acm-on-the-supercomputer-in-my-backyard-has-agents-6-00-pm-at-uic-s-computer-design-research-and-learning-center-cdrlc-room-1413-850-w-taylor-st-chicago-revisiting-my-2012-chicago-acm-talk-and-tracing-alcf-s-path-from-intrepid-and-mira-through-aurora-and-on-toward-helios-as-leadership-class-systems-couple-to-experiments-like-the-advanced-photon-source-in-real-time-and-ai-agents-begin-to-plan-launch-and-analyze-work-alongside-scientists",
-          title: 'Speaking at Chicago ACM on The Supercomputer in My Backyard Has Agents, 6:00...',
+            },},{id: "news-spoke-at-chicago-acm-on-the-supercomputer-in-my-backyard-has-agents-at-uic-s-computer-design-research-and-learning-center-revisiting-my-2012-chicago-acm-talk-the-talk-traced-alcf-s-path-from-intrepid-and-mira-through-aurora-toward-helios-as-leadership-class-systems-couple-to-experiments-like-the-advanced-photon-source-in-real-time-and-ai-agents-begin-to-plan-launch-and-analyze-work-alongside-scientists",
+          title: 'Spoke at Chicago ACM on The Supercomputer in My Backyard Has Agents at...',
           description: "",
           section: "News",},{id: "news-teaching-introduction-to-high-performance-computing-cs455-again-starting-spring-2027",
           title: 'Teaching Introduction to High Performance Computing (CS455) again, starting Spring 2027.',
