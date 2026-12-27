@@ -46,7 +46,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "",
+          description: "Curriculum vitae of Michael E. Papka, with interactive career, publication, funding, research theme and collaborator charts.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
