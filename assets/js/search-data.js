@@ -1026,8 +1026,8 @@ ninja.data = [{
           description: "Lectures and discussions of current research and technical developments in computer science for beginning graduate research students. Topics emphasize open problems and recent scientific advances.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/cs600-big-ideas/";
-            },},{id: "teachings-cs-627-data-visualization-niu",
-          title: 'CS 627: Data Visualization [NIU]',
+            },},{id: "teachings-cs-490-627-data-visualization-niu",
+          title: 'CS 490, 627: Data Visualization [NIU]',
           description: "Introduction to data visualization with a focus on computer-based design approaches and techniques for manipulating and visualizing data from scientific, social science, financial, and medical domains.",
           section: "Teachings",handler: () => {
               window.location.href = "/teachings/cs627-data-visualization/";
