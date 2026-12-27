@@ -670,8 +670,8 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2023_10_01-OneAPI/";
-            },},{id: "news-part-of-2023-ieee-scivis-contest-winning-team-with-evl-alumnus-and-st-thomas-university-students",
-          title: 'Part of 2023 IEEE SciVis Contest winning team with EVL alumnus and St....',
+            },},{id: "news-part-of-2023-ieee-scivis-contest-winning-team-with-evl-alumnus-and-university-of-st-thomas-students",
+          title: 'Part of 2023 IEEE SciVis Contest winning team with EVL alumnus and University...',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2023_10_23-VisContest/";
@@ -808,8 +808,8 @@ ninja.data = [{
           section: "News",},{id: "news-named-an-argonne-distinguished-fellow-a-recognition-given-to-laboratory-researchers-for-sustained-scientific-excellence-and-leadership",
           title: 'Named an Argonne Distinguished Fellow, a recognition given to laboratory researchers for sustained...',
           description: "",
-          section: "News",},{id: "news-part-of-the-newly-funded-nsf-project-sage-grande-an-open-artificial-intelligence-testbed-for-edge-computing-and-intelligent-sensing-the-initiative-aims-to-advance-ai-research-by-developing-a-national-scale-testbed-that-integrates-edge-computing-with-intelligent-sensing-technologies-facilitating-real-time-data-analysis-and-decision-making-in-diverse-environments",
-          title: 'Part of the newly funded NSF project, Sage Grande: An Open Artificial Intelligence...',
+          section: "News",},{id: "news-part-of-the-newly-funded-nsf-project-sage-grande-an-open-super-intelligence-testbed-for-edge-computing-and-intelligent-sensing-the-initiative-aims-to-advance-ai-research-by-developing-a-national-scale-testbed-that-integrates-edge-computing-with-intelligent-sensing-technologies-facilitating-real-time-data-analysis-and-decision-making-in-diverse-environments",
+          title: 'Part of the newly funded NSF project, Sage Grande: An Open Super Intelligence...',
           description: "",
           section: "News",},{id: "news-co-pi-on-new-nsf-project-with-professor-zhiling-lan-titled-shf-small-beyond-performance-energy-conscious-high-performance-computing-focused-on-running-hybrid-workloads-energy-efficiently-on-heterogeneous-hpc-systems",
           title: 'Co-PI on new NSF project with Professor Zhiling Lan titled SHF:Small: Beyond Performance:...',
@@ -936,6 +936,11 @@ ninja.data = [{
           description: "A education focused program to train physics and computer science students in the computational tools necessary to advance the particle physics field.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/c2thep2/";
+            },},{id: "projects-connectomics",
+          title: 'Connectomics',
+          description: "Uses AI and leadership-class computing to trace neurons through very large microscopy datasets, with synthetic ground truth and workload-aware scheduling to make brain mapping practical at scale.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/connectomics/";
             },},{id: "projects-daimsl",
           title: 'daimsl',
           description: "Digital twins and AI-enabled  &amp; IMmmersive Environments for Automated Scientific Laboratories",
@@ -956,6 +961,11 @@ ninja.data = [{
           description: "An open artificial intelligence testbed integrating edge computing and intelligent sensing to advance AI-enabled scientific research and broaden participation in AI discovery.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/grande/";
+            },},{id: "projects-image-insight-intervention-ai-for-medical-imaging",
+          title: 'Image, Insight, Intervention: AI for Medical Imaging',
+          description: "Develops AI, computing, and visualization methods that carry medical imaging from the data that is collected, to an understanding of what it shows, to better-informed care.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/i3/";
             },},{id: "projects-digital-twin",
           title: 'digital twin',
           description: "Utilizing tele-robotic and eventually tele-autonomous operations with digital twins, to enhance virtual interaction and control.",
@@ -981,6 +991,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/seer/";
+            },},{id: "projects-self-driving-labs",
+          title: 'Self-Driving Labs',
+          description: "Studies the computer science of self-driving laboratories, including workflow, scheduling, resource constraints, and how people interact with and visualize the lab environment.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/selfdriving/";
             },},{id: "teachings-cs-340-data-structures-and-algorithm-analysis-niu",
           title: 'CS 340: Data Structures and Algorithm Analysis [NIU]',
           description: "Application of analysis and design techniques to non-numeric algorithms on data structures. Utilization of algorithmic analysis and design criteria in the selection of methods for data manipulation.",

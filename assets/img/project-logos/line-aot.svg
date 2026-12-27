@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- city blocks along the street -->
+  <path d="M250,392 V270 H318 M318,392 V214 H392 V392 M476,392 V246 H546 V392" stroke-width="3.5" opacity="0.6"/>
+  <path d="M272,300 H296 M272,330 H296 M343,246 H367 M343,276 H367 M343,306 H367 M499,278 H523 M499,308 H523" stroke-width="3.5" opacity="0.4"/>
+
+  <!-- edge sensor node, as in Sage Grande -->
+  <line x1="180" y1="392" x2="180" y2="230"/>
+  <rect x="164" y="200" width="32" height="30" rx="4"/>
+  <path d="M150,190 C165,175 195,175 210,190" stroke-width="3.5"/>
+  <path d="M138,178 C160,155 200,155 222,178" stroke-width="3.5" opacity="0.6"/>
+
+  <!-- two more of the same node, on poles across the city -->
+  <line x1="434" y1="392" x2="434" y2="160"/>
+  <rect x="418" y="130" width="32" height="30" rx="4"/>
+  <path d="M404,120 C419,105 449,105 464,120" stroke-width="3.5"/>
+  <path d="M392,108 C414,85 454,85 476,108" stroke-width="3.5" opacity="0.6"/>
+  <line x1="630" y1="392" x2="630" y2="250"/>
+  <rect x="614" y="220" width="32" height="30" rx="4"/>
+  <path d="M600,210 C615,195 645,195 660,210" stroke-width="3.5"/>
+  <path d="M588,198 C610,175 650,175 672,198" stroke-width="3.5" opacity="0.6"/>
+
+  <!-- the nodes form one array -->
+  <path d="M196,211 L418,149 M450,151 L614,229" stroke-width="3.5" opacity="0.7"/>
+
+  <!-- ground / horizon -->
+  <line x1="90" y1="392" x2="710" y2="392" stroke-width="3.5" opacity="0.4"/>
+</svg>

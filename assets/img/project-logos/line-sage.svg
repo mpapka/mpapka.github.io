@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- central compute hub, as in Sage Grande -->
+  <polygon points="400,150 452,180 452,240 400,270 348,240 348,180"/>
+  <circle cx="400" cy="210" r="6" fill="#111111" stroke="none"/>
+
+  <!-- edge sensor node, as in Sage Grande -->
+  <line x1="180" y1="392" x2="180" y2="230"/>
+  <rect x="164" y="200" width="32" height="30" rx="4"/>
+  <path d="M150,190 C165,175 195,175 210,190" stroke-width="3.5"/>
+  <path d="M138,178 C160,155 200,155 222,178" stroke-width="3.5" opacity="0.6"/>
+
+  <!-- what the sensor sees: a tree, recognized at the edge -->
+  <path d="M610,392 V246 M610,318 L636,292 M610,298 L588,278"/>
+  <path d="M590,270 C560,272 546,246 560,224 C554,192 580,170 610,170 C640,170 666,192 660,224 C674,246 660,274 632,268"/>
+  <path d="M526,180 V146 H560 M660,146 H694 V180 M694,320 V354 H660 M560,354 H526 V320"/>
+
+  <!-- links from the sensor to the hub, and from the hub to what it recognized -->
+  <line x1="196" y1="215" x2="348" y2="210" stroke-width="3.5" opacity="0.7"/>
+  <line x1="452" y1="210" x2="526" y2="210" stroke-width="3.5" stroke-dasharray="6 8"/>
+
+  <!-- ground / horizon -->
+  <line x1="90" y1="392" x2="710" y2="392" stroke-width="3.5" opacity="0.4"/>
+</svg>

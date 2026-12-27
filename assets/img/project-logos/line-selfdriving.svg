@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- gantry rail and the pipette it carries -->
+  <path d="M100,110 H215 M265,110 H380"/>
+  <rect x="215" y="92" width="50" height="36" rx="6"/>
+  <line x1="240" y1="128" x2="240" y2="170"/>
+  <polyline points="226,170 254,170 240,214 226,170"/>
+  <circle cx="240" cy="236" r="5" fill="#111111" stroke="none"/>
+
+  <!-- three sample vials on the bench -->
+  <path d="M130,262 V340 A20,20 0 0 0 170,340 V262"/>
+  <path d="M220,262 V340 A20,20 0 0 0 260,340 V262"/>
+  <path d="M310,262 V340 A20,20 0 0 0 350,340 V262"/>
+  <path d="M130,316 H170 M220,296 H260 M310,328 H350" stroke-width="3.5" opacity="0.6"/>
+  <line x1="100" y1="382" x2="380" y2="382" stroke-width="3.5" opacity="0.4"/>
+
+  <!-- measurements out to the planner -->
+  <path d="M372,328 H590 V286" stroke-width="3.5"/>
+  <polygon points="582,286 598,286 590,272" fill="#111111" stroke="none"/>
+
+  <!-- planner: a small network choosing among next experiments -->
+  <circle cx="590" cy="246" r="26"/>
+  <circle cx="590" cy="246" r="5" fill="#111111" stroke="none"/>
+  <circle cx="520" cy="180" r="12"/>
+  <circle cx="590" cy="166" r="12"/>
+  <circle cx="660" cy="180" r="12"/>
+  <path d="M571,228 L529,188 M590,220 V178 M609,228 L651,188" stroke-width="3.5"/>
+
+  <!-- chosen next experiment, back to the robot -->
+  <path d="M590,154 V110 H414" stroke-dasharray="6 8"/>
+  <polygon points="414,102 414,118 400,110" fill="#111111" stroke="none"/>
+</svg>

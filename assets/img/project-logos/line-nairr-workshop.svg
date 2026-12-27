@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- software stack: three layers -->
+  <rect x="290" y="150" width="220" height="44" rx="6"/>
+  <rect x="290" y="208" width="220" height="44" rx="6"/>
+  <rect x="290" y="266" width="220" height="44" rx="6"/>
+  <circle cx="314" cy="172" r="5" fill="#111111" stroke="none"/>
+  <circle cx="314" cy="230" r="5" fill="#111111" stroke="none"/>
+  <circle cx="314" cy="288" r="5" fill="#111111" stroke="none"/>
+  <path d="M340,172 H480 M340,230 H450 M340,288 H480" stroke-width="3.5" opacity="0.6"/>
+
+  <!-- different processors underneath -->
+  <path d="M325,310 V334 M400,310 V334 M475,310 V334" stroke-width="3.5"/>
+  <rect x="304" y="334" width="42" height="42" rx="4"/>
+  <rect x="379" y="334" width="42" height="42" rx="4"/>
+  <rect x="454" y="334" width="42" height="42" rx="4"/>
+  <circle cx="325" cy="355" r="5" fill="#111111" stroke="none"/>
+  <path d="M400,334 V376 M379,355 H421" stroke-width="3.5"/>
+  <circle cx="475" cy="355" r="10" stroke-width="3.5"/>
+
+  <!-- three groups in discussion, each contributing to the stack -->
+  <path d="M112,130 H208 A10,10 0 0 1 218,140 V190 A10,10 0 0 1 208,200 H180 L162,222 V200 H112 A10,10 0 0 1 102,190 V140 A10,10 0 0 1 112,130 Z"/>
+  <path d="M592,130 H688 A10,10 0 0 1 698,140 V190 A10,10 0 0 1 688,200 H638 V222 L620,200 H592 A10,10 0 0 1 582,190 V140 A10,10 0 0 1 592,130 Z"/>
+  <path d="M352,62 H448 A10,10 0 0 1 458,72 V104 A10,10 0 0 1 448,114 H420 L400,136 V114 H352 A10,10 0 0 1 342,104 V72 A10,10 0 0 1 352,62 Z"/>
+  <path d="M126,154 H194 M126,176 H172 M606,154 H674 M606,176 H652 M362,88 H438" stroke-width="3.5" opacity="0.6"/>
+  <path d="M218,172 H290 M582,172 H510" stroke-dasharray="6 8" stroke-width="3.5"/>
+</svg>

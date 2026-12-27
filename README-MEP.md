@@ -165,8 +165,8 @@ Removed al-folio demos: `data-science-fundamentals.md`, `introduction-to-machine
 
 ### _bibliography/papers.bib
 
-- Added `google_scholar_id` field to 265 entries (via `fetch_scholar_ids.py`)
-- All entries have `bibtex_show`, `dimensions`, `altmetric` fields
+- An exact copy of `papers.bib` in the CV project, which is the master. Edit it there, then copy the whole file here and run `bin/build_cv_charts.py`.
+- `google_scholar_id`, `bibtex_show`, `dimensions` and `altmetric` are website fields, and they are kept in the master too.
 
 ### _bibliography/ (New utility scripts)
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- dividing line between the real hot box and its digital twin -->
+  <line x1="400" y1="66" x2="400" y2="390" stroke-dasharray="4 10" stroke-width="3.5" opacity="0.6"/>
+
+  <!-- shielded hot box: outer and inner wall -->
+  <rect x="90" y="74" width="276" height="290" rx="12"/>
+  <rect x="110" y="94" width="236" height="250" rx="6" stroke-width="3.5" opacity="0.6"/>
+
+  <!-- robot arm inside it, the same arm as in the current robotics project -->
+  <circle cx="227" cy="325" r="19"/>
+  <polyline points="227,306 227,276 164,219 219,157 274,133"/>
+  <circle cx="164" cy="219" r="7" fill="#111111" stroke="none"/>
+  <circle cx="219" cy="157" r="7" fill="#111111" stroke="none"/>
+  <polyline points="264,115 274,133 295,124"/>
+
+  <!-- vial of isotope in its holder -->
+  <path d="M290,246 V312 A10,10 0 0 0 310,312 V246"/>
+  <path d="M276,344 V290 H290 M310,290 H324 V344" stroke-width="3.5"/>
+  <circle cx="300" cy="304" r="4" fill="#111111" stroke="none"/>
+
+  <!-- digital twin on a screen, dashed to read as virtual -->
+  <rect x="434" y="74" width="276" height="290" rx="12"/>
+  <path d="M572,364 V388 M524,388 H620"/>
+  <g stroke-dasharray="6 8" opacity="0.85">
+    <circle cx="573" cy="325" r="19"/>
+    <polyline points="573,306 573,276 636,219 581,157 526,133"/>
+    <polyline points="536,115 526,133 505,124"/>
+    <path d="M510,246 V312 A10,10 0 0 1 490,312 V246"/>
+  </g>
+  <circle cx="636" cy="219" r="7" fill="#111111" stroke="none"/>
+  <circle cx="581" cy="157" r="7" fill="#111111" stroke="none"/>
+</svg>

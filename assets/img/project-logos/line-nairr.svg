@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- central compute hub, as in Sage Grande -->
+  <polygon points="400,150 452,180 452,240 400,270 348,240 348,180"/>
+  <circle cx="400" cy="210" r="6" fill="#111111" stroke="none"/>
+
+  <!-- edge sensor node, as in Sage Grande -->
+  <line x1="180" y1="392" x2="180" y2="230"/>
+  <rect x="164" y="200" width="32" height="30" rx="4"/>
+  <path d="M150,190 C165,175 195,175 210,190" stroke-width="3.5"/>
+  <path d="M138,178 C160,155 200,155 222,178" stroke-width="3.5" opacity="0.6"/>
+
+  <!-- computing center at the far end: two racks -->
+  <rect x="560" y="130" width="64" height="262" rx="8"/>
+  <rect x="640" y="130" width="64" height="262" rx="8"/>
+  <path d="M560,195 H624 M560,261 H624 M560,327 H624 M640,195 H704 M640,261 H704 M640,327 H704" stroke-width="3.5"/>
+  <circle cx="578" cy="163" r="5" fill="#111111" stroke="none"/>
+  <circle cx="658" cy="163" r="5" fill="#111111" stroke="none"/>
+  <path d="M592,163 H608 M672,163 H688" stroke-width="3.5" opacity="0.6"/>
+
+  <!-- links along the continuum, from sensor to hub to center -->
+  <line x1="196" y1="215" x2="348" y2="210" stroke-width="3.5" opacity="0.7"/>
+  <line x1="452" y1="210" x2="560" y2="228" stroke-width="3.5" opacity="0.7"/>
+
+  <!-- ground / horizon -->
+  <line x1="90" y1="392" x2="710" y2="392" stroke-width="3.5" opacity="0.4"/>
+</svg>
