@@ -201,7 +201,7 @@ Removed al-folio demos: `data-science-fundamentals.md`, `introduction-to-machine
 
 ### .gitignore
 
-Added: `.claude/`, `CLAUDE.md`, `AGENTS.md`
+Added: `AGENTS.md`
 
 ### Other Files Added
 
