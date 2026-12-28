@@ -8,8 +8,8 @@ Personal academic website for Michael E. Papka, built on [al-folio v0.16.3](http
 
 ## Branch Workflow
 
-- `dev` — working branch, all changes go here
-- `main` — production, merges via PR trigger deploy to `mpapka.github.io`
+- `dev`: working branch, all changes go here; pushing it deploys to `mpapka.github.io`
+- `main`: updated from `dev` by PR; pushing or merging to it also deploys, so bring it up to date with `dev` first or older content goes live
 - `upstream` remote tracks al-folio for future syncs
 
 ## Local Development
@@ -177,7 +177,7 @@ Removed al-folio demos: `data-science-fundamentals.md`, `introduction-to-machine
 
 - Modified to deploy to `mpapka/mpapka.github.io` repo (not gh-pages branch)
 - Requires `DEPLOY_TOKEN` secret (see `DEPLOY_SETUP.md`)
-- Triggers only on push to `main`
+- Triggers on push to `main` or `dev`, so pushing either branch publishes the live site (it can also be run by hand from the Actions tab)
 
 ### Content (Added)
 
