@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62.6" height="35.8" viewBox="90 46 626 358" fill="none" stroke="#111111" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- stack of serial image sections, front section outlined in full -->
+  <polyline points="154,138 154,108 334,108 334,290 312,290" stroke-width="8.05" opacity="0.5"/>
+  <polyline points="132,168 132,138 312,138 312,320 282,320" stroke-width="8.05" opacity="0.7"/>
+  <rect x="100" y="168" width="182" height="182" rx="6"/>
+
+  <!-- cell cross-sections in the front section; the dot marks the one being traced -->
+  <path d="M122,218 C122,190 172,184 180,206 C188,232 150,250 134,242 C126,238 122,230 122,218 Z" stroke-width="8.05" opacity="0.6"/>
+  <path d="M124,300 C122,272 158,268 168,288 C176,310 158,332 142,328 C130,325 125,314 124,300 Z" stroke-width="8.05" opacity="0.6"/>
+  <circle cx="230" cy="268" r="26"/>
+  <circle cx="230" cy="268" r="10.8" fill="#111111" stroke="none"/>
+
+  <!-- from the stack of sections to the reconstructed cell -->
+  <line x1="346" y1="230" x2="424" y2="230" stroke-dasharray="13.8 18.4" stroke-width="8.05"/>
+
+  <!-- first reconstructed neuron: cell body and branches -->
+  <circle cx="450" cy="230" r="26"/>
+  <path d="M438,207 C428,176 420,150 396,124"/>
+  <path d="M428,166 C442,142 446,122 444,92"/>
+  <path d="M464,208 C482,182 496,164 526,150"/>
+  <path d="M446,256 C444,290 430,322 404,350"/>
+  <path d="M438,303 C456,322 462,342 462,370"/>
+
+  <!-- its axon, meeting the second neuron at a synapse -->
+  <path d="M476,234 C530,244 556,286 604,290" stroke-width="13.8"/>
+  <circle cx="611" cy="290" r="12.6" fill="#111111" stroke="none"/>
+
+  <!-- second neuron -->
+  <circle cx="650" cy="290" r="26"/>
+  <path d="M656,265 C662,230 676,206 706,184"/>
+  <path d="M664,312 C680,330 688,348 690,374"/>
+</svg>
