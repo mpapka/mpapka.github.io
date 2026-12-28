@@ -1,6 +1,6 @@
 # Deploy Setup: MEPWebsite2 → mpapka.github.io
 
-This site auto-deploys to `mpapka.github.io` when changes are merged to the `main` branch. For this to work, the GitHub Action needs a Personal Access Token (PAT) with permission to push to the `mpapka.github.io` repo.
+This site auto-deploys to `mpapka.github.io` whenever `dev` or `main` is pushed, including when a PR is merged into `main`. For this to work, the GitHub Action needs a Personal Access Token (PAT) with permission to push to the `mpapka.github.io` repo.
 
 ## Step 1: Create a Personal Access Token
 
@@ -27,27 +27,22 @@ This site auto-deploys to `mpapka.github.io` when changes are merged to the `mai
 
 ## Step 3: Verify
 
-1. Create a PR from `dev` to `main` on [MEPWebsite2](https://github.com/mpapka/MEPWebsite2/compare/main...dev)
-2. Merge the PR
-3. Go to [Actions](https://github.com/mpapka/MEPWebsite2/actions) and watch the "Deploy site" workflow run
-4. Once complete, check [mpapka.github.io](https://mpapka.github.io) for the updated site
+1. Push a change to `dev`
+2. Go to [Actions](https://github.com/mpapka/MEPWebsite2/actions) and watch the "Deploy site" workflow run
+3. Once complete, check [mpapka.github.io](https://mpapka.github.io) for the updated site
 
 ## Workflow Summary
 
 ```
-dev branch (work here)
+Push to dev (work here), or push/merge to main
     │
-    ├── Push changes
-    │
-    └── Open PR to main
+    └── GitHub Action triggers
             │
-            └── Merge PR
-                    │
-                    └── GitHub Action triggers
-                            │
-                            ├── Builds Jekyll site
-                            └── Pushes _site/ to mpapka.github.io
+            ├── Builds Jekyll site
+            └── Pushes _site/ to mpapka.github.io
 ```
+
+The live site shows whichever branch was pushed last, so bring `main` up to date with `dev` before pushing it.
 
 ## Token Renewal
 
