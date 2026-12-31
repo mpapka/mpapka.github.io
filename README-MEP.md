@@ -169,7 +169,7 @@ Removed al-folio demos: `data-science-fundamentals.md`, `introduction-to-machine
 
 ### Syncing from the CV repo
 
-After any fix in the CV repo (papers.bib or the CV), run `bin/syncFromCV.sh` from the website folder on the local Mac. It pulls the CV repo (unless it has uncommitted changes), regenerates `papkaStudents.bib`, copies `papers.bib` here, rebuilds the chart data, writes the headline numbers into `vcvSummary.tex` and `_data/cv_visual.yml`, compiles `visualFull.pdf` and `visualSummary.pdf` into `assets/pdf/`, and builds the site with PurgeCSS into `_site/`. It never commits or pushes. `--no-site` skips the site build. Co-authors are counted as distinct people by last name and first initial, accents ignored.
+After any fix in the CV repo (papers.bib or the CV), run `bin/syncFromCV.sh` from the website folder on the local Mac. It pulls the CV repo (unless it has uncommitted changes), regenerates `papkaStudents.bib`, copies `papers.bib` here, rebuilds the chart data, writes the headline numbers into `vcvSummary.tex` and `_data/cv_visual.yml`, compiles `visualFull.pdf` and `visualSummary.pdf` with the CV repo's `Makefile` and copies them into `assets/pdf/`, and builds the site with PurgeCSS into `_site/`. It never commits or pushes. `--no-site` skips the site build. Co-authors are counted as distinct people by last name and first initial, accents ignored.
 - `google_scholar_id`, `bibtex_show`, `dimensions` and `altmetric` are website fields, and they are kept in the master too.
 
 ### _bibliography/ (New utility scripts)
